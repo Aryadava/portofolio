@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryadava Ruvirifqika - Graphic Designer, Video Editor &amp; Content Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg-main: #FFFFFF;
+      --bg-soft: #F8F9FA;
+      --text-main: #111827;
+      --text-muted: #6B7280;
+      --accent: #2563EB;
+      --border-soft: #E5E7EB;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+    .project-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -12px rgba(17, 24, 39, 0.10);
+      border-color: #D1D5DB;
+    }
+    .project-card img {
+      transition: transform 0.4s ease;
+    }
+    .project-card:hover img {
+      transform: scale(1.03);
+    }
+    .filter-btn.active {
+      background-color: #111827;
+      color: #FFFFFF;
+      border-color: #111827;
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Navigasi -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#beranda" class="font-heading font-extrabold text-lg tracking-tight text-gray-900 flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-blue-600 inline-block"></span>
+        <span>Aryadava R.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-600">
+        <a href="#karya" class="hover:text-gray-900 transition-colors">Karya</a>
+        <a href="#tentang" class="hover:text-gray-900 transition-colors">Tentang</a>
+        <a href="#layanan" class="hover:text-gray-900 transition-colors">Layanan</a>
+        <a href="#kontak" class="hover:text-gray-900 transition-colors">Kontak</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="https://drive.google.com/file/d/1-w1WN0QitBcED7GEw-g4OsPKdOkq6SVM/view" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-gray-700 hover:text-gray-900 px-3 py-2 rounded-lg transition-colors">
+          PDF Portofolio
+        </a>
+        <a href="#kontak" class="text-sm font-semibold bg-gray-900 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+          Hubungi Saya
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 py-4 space-y-2">
+      <a href="#karya" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Karya</a>
+      <a href="#tentang" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Tentang &amp; Pengalaman</a>
+      <a href="#layanan" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Layanan</a>
+      <a href="#kontak" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100">Kontak</a>
+      <a href="https://drive.google.com/file/d/1-w1WN0QitBcED7GEw-g4OsPKdOkq6SVM/view" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-sm font-semibold text-blue-600 hover:bg-blue-50">
+        Buka PDF Portofolio
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+              Tersedia untuk Proyek Freelance &amp; Kolaborasi Brand
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-sm font-semibold uppercase tracking-wider text-gray-500">
+                Graphic Designer &bull; Video Editor &bull; Content Creator
+              </p>
+              <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-gray-900 leading-tight">
+                Halo, saya <span class="text-blue-600">Aryadava Ruvirifqika</span>.
+              </h1>
+            </div>
+
+            <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl">
+              Saya berfokus pada pembuatan visual yang menarik dan hasil yang berdampak. Berpengalaman sejak 2022 menggarap desain feed Instagram, video promosi produk, hingga konsep konten kreatif yang engaging untuk berbagai brand di Surabaya dan secara remote.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#karya" class="inline-flex items-center gap-2 bg-gray-900 text-white text-sm font-semibold px-5 py-3 rounded-xl hover:bg-blue-600 transition-colors">
+                <span>Lihat Galeri Karya</span>
+                <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+              </a>
+              <a href="https://wa.me/6281230415826" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white text-gray-900 border border-gray-300 text-sm font-semibold px-5 py-3 rounded-xl hover:border-gray-900 transition-colors">
+                <i data-lucide="message-circle" class="w-4 h-4 text-blue-600"></i>
+                <span>Diskusi via WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Ringkasan Statistik Nyata -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-200 max-w-lg">
+              <div>
+                <p class="font-heading text-2xl sm:text-3xl font-extrabold text-gray-900">4+ Thn</p>
+                <p class="text-xs sm:text-sm text-gray-500 mt-0.5">Pengalaman Kreatif</p>
+              </div>
+              <div>
+                <p class="font-heading text-2xl sm:text-3xl font-extrabold text-gray-900">166 rb+</p>
+                <p class="text-xs sm:text-sm text-gray-500 mt-0.5">Views Video Promo</p>
+              </div>
+              <div>
+                <p class="font-heading text-2xl sm:text-3xl font-extrabold text-gray-900">3+ Brand</p>
+                <p class="text-xs sm:text-sm text-gray-500 mt-0.5">Klien Aktif &amp; Remote</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto Profil -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm">
+              <div class="bg-gray-50 border border-gray-200 rounded-3xl p-3 shadow-sm">
+                <div class="overflow-hidden rounded-2xl aspect-[4/5] bg-sky-100">
+                  <img
+                    src="assets/images/profile_aryadava.jpg"
+                    alt="Foto profil Aryadava Ruvirifqika"
+                    class="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div class="flex items-center justify-between px-2 pt-3 pb-1">
+                  <div>
+                    <p class="font-heading font-bold text-sm text-gray-900">Aryadava Ruvirifqika</p>
+                    <p class="text-xs text-gray-500">Surabaya &bull; Remote Ready</p>
+                  </div>
+                  <span class="text-xs font-semibold text-gray-700 bg-white border border-gray-200 px-2.5 py-1 rounded-full">
+                    Portofolio 2026
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Karya & Filter Kategori -->
+    <section id="karya" class="py-16 sm:py-24 bg-[#F8F9FA] border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="space-y-2 max-w-xl">
+            <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">Galeri Pilihan</p>
+            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-gray-900">Karya &amp; Studi Kasus</h2>
+            <p class="text-sm sm:text-base text-gray-600">
+              Klik salah satu karya untuk melihat detail peran, tantangan, solusi kreatif, tools yang digunakan, dan tautan file aslinya.
+            </p>
+          </div>
+
+          <!-- 4 Tab Filter Kategori -->
+          <div id="filter-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" data-filter="semua" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-gray-300 bg-white text-gray-700 hover:border-gray-900 transition-colors">
+              Semua <span class="ml-1 opacity-75" data-count="semua"></span>
+            </button>
+            <button type="button" data-filter="desain-grafis" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-gray-300 bg-white text-gray-700 hover:border-gray-900 transition-colors">
+              Desain Grafis <span class="ml-1 opacity-75" data-count="desain-grafis"></span>
+            </button>
+            <button type="button" data-filter="editing" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-gray-300 bg-white text-gray-700 hover:border-gray-900 transition-colors">
+              Video Editing <span class="ml-1 opacity-75" data-count="editing"></span>
+            </button>
+            <button type="button" data-filter="content-creator" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-gray-300 bg-white text-gray-700 hover:border-gray-900 transition-colors">
+              Content Creation <span class="ml-1 opacity-75" data-count="content-creator"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Proyek -->
+        <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Tautan ke Folder Drive Lengkap -->
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 bg-white border border-gray-200 rounded-2xl p-5">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+              <i data-lucide="folder-open" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-gray-900">Ingin melihat arsip video &amp; desain lengkap?</p>
+              <p class="text-xs sm:text-sm text-gray-500">Seluruh file MP4 dan artboard resolusi penuh tersedia di Google Drive.</p>
+            </div>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1lLH067x3CSBA_-FM50sA89pNP1af_Iha" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 whitespace-nowrap">
+            <span>Buka Folder Drive</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya, Pengalaman & Tools -->
+    <section id="tentang" class="py-16 sm:py-24 bg-white border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Kolom Kiri: Pengalaman -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="space-y-2">
+              <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">Rekam Jejak</p>
+              <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Pengalaman Kerja</h2>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-5 rounded-2xl border border-gray-200 bg-[#F8F9FA]">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <h3 class="font-heading font-bold text-base text-gray-900">Editor &amp; Content Creator &mdash; HOMJ Furniture</h3>
+                  <span class="text-xs font-semibold text-blue-700 bg-blue-50 border border-blue-100 px-2.5 py-0.5 rounded-full">2025 - 2026 &bull; Full-Time</span>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Bertanggung jawab penuh selama 1 tahun atas pembuatan script, konsep konten, desain feed Instagram promo, dan editing video produk/engaging untuk mendorong awareness dan penjualan showroom.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl border border-gray-200 bg-white">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <h3 class="font-heading font-bold text-base text-gray-900">Graphic Designer &amp; Video Editor &mdash; Bengkel Koh Hay</h3>
+                  <span class="text-xs font-semibold text-gray-700 bg-gray-100 px-2.5 py-0.5 rounded-full">2024 - 2026 &bull; Remote</span>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Selama 2 tahun bekerja secara remote mengelola desain feed Instagram edukatif otomotif dan editing video pengerjaan bengkel agar tampil menarik dan tepat sasaran sesuai brief klien.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl border border-gray-200 bg-white">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <h3 class="font-heading font-bold text-base text-gray-900">Graphic Designer &mdash; Kamalaspa.sby</h3>
+                  <span class="text-xs font-semibold text-gray-700 bg-gray-100 px-2.5 py-0.5 rounded-full">6 Bulan &bull; Remote</span>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Merancang visual feed Instagram untuk Kamala Spa and Family Reflexiology dengan nuansa wellness yang menenangkan, termasuk konten layanan treatment dan testimoni pelanggan.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl border border-gray-200 bg-white">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                  <h3 class="font-heading font-bold text-base text-gray-900">Freelance Editor</h3>
+                  <span class="text-xs font-semibold text-gray-700 bg-gray-100 px-2.5 py-0.5 rounded-full">2022 - 2024</span>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Menggarap beragam proyek video promosi, konten media sosial, dan produksi kreatif untuk kebutuhan klien independen.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Software & Keahlian -->
+          <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-4">
+              <div class="space-y-2">
+                <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">Perangkat Utama</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Software &amp; Keahlian</h2>
+              </div>
+
+              <div class="space-y-3 pt-1">
+                <div class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-white">
+                  <div class="w-11 h-11 rounded-xl bg-gray-900 text-white font-heading font-extrabold text-sm flex items-center justify-center shrink-0">Ps</div>
+                  <div>
+                    <p class="font-heading font-bold text-sm text-gray-900">Adobe Photoshop</p>
+                    <p class="text-xs text-gray-500">Desain feed Instagram, katalog promo, manipulasi visual</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-white">
+                  <div class="w-11 h-11 rounded-xl bg-blue-600 text-white font-heading font-extrabold text-sm flex items-center justify-center shrink-0">Pr</div>
+                  <div>
+                    <p class="font-heading font-bold text-sm text-gray-900">Adobe Premiere Pro</p>
+                    <p class="text-xs text-gray-500">Editing video promosi, storytelling, color &amp; audio polish</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-white">
+                  <div class="w-11 h-11 rounded-xl bg-gray-100 border border-gray-300 text-gray-900 font-heading font-extrabold text-sm flex items-center justify-center shrink-0">CC</div>
+                  <div>
+                    <p class="font-heading font-bold text-sm text-gray-900">CapCut</p>
+                    <p class="text-xs text-gray-500">Short-form Reels/TikTok cepat, teks dinamis &amp; pacing viral</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#F8F9FA] border border-gray-200 space-y-4">
+              <h3 class="font-heading font-bold text-base text-gray-900">Keahlian Inti</h3>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="flex items-center gap-2 text-sm text-gray-700 bg-white border border-gray-200 rounded-xl px-3.5 py-2.5">
+                  <i data-lucide="pen-tool" class="w-4 h-4 text-blue-600 shrink-0"></i>
+                  <span class="font-medium">Designing</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-gray-700 bg-white border border-gray-200 rounded-xl px-3.5 py-2.5">
+                  <i data-lucide="lightbulb" class="w-4 h-4 text-blue-600 shrink-0"></i>
+                  <span class="font-medium">Creative Thinking</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-gray-700 bg-white border border-gray-200 rounded-xl px-3.5 py-2.5">
+                  <i data-lucide="clapperboard" class="w-4 h-4 text-blue-600 shrink-0"></i>
+                  <span class="font-medium">Editing Video</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-gray-700 bg-white border border-gray-200 rounded-xl px-3.5 py-2.5">
+                  <i data-lucide="clock" class="w-4 h-4 text-blue-600 shrink-0"></i>
+                  <span class="font-medium">Time Management</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan & Cara Kerja -->
+    <section id="layanan" class="py-16 sm:py-24 bg-[#F8F9FA] border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="space-y-2 max-w-xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">Layanan</p>
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-gray-900">Bagaimana Saya Membantu Brand Anda</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+              <i data-lucide="layout-grid" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-gray-900">Desain Grafis Media Sosial</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Pembuatan feed Instagram edukatif, katalog promo, dan visual identitas brand yang rapi, terbaca jelas, dan selaras dengan brief bisnis.
+            </p>
+          </div>
+
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+              <i data-lucide="film" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-gray-900">Video Editing Promosi &amp; Reels</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Pengeditan video pendek untuk Reels, TikTok, dan promosi produk dengan hook kuat, ritme dinamis, dan visual teks yang mendorong konversi.
+            </p>
+          </div>
+
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 space-y-3">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-gray-900">Content Creation &amp; Konsep</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Perancangan ide konten, penulisan script, hingga eksekusi visual yang relevan dengan audiens untuk meningkatkan jangkauan organik dan interaksi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-6">
+        <p class="text-xs font-semibold uppercase tracking-wider text-blue-600">Kontak</p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-gray-900">
+          Siap Membuat Konten Brand Anda Lebih Menonjol?
+        </h2>
+        <p class="text-sm sm:text-base text-gray-600 max-w-xl mx-auto leading-relaxed">
+          Hubungi saya langsung melalui WhatsApp atau email untuk mendiskusikan kebutuhan desain grafis, video editing, atau kerja sama konten rutin.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <a href="https://wa.me/6281230415826" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gray-900 text-white text-sm font-semibold px-6 py-3.5 rounded-xl hover:bg-blue-600 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp: (+62) 812-3041-5826</span>
+          </a>
+
+          <button id="copy-email-btn" type="button" class="inline-flex items-center gap-2 bg-white text-gray-900 border border-gray-300 text-sm font-semibold px-6 py-3.5 rounded-xl hover:border-gray-900 transition-colors">
+            <i data-lucide="mail" class="w-4 h-4 text-blue-600"></i>
+            <span>aryadavaaa@gmail.com</span>
+            <i data-lucide="copy" class="w-3.5 h-3.5 text-gray-400"></i>
+          </button>
+        </div>
+
+        <div class="pt-4 flex flex-wrap items-center justify-center gap-6 text-sm text-gray-500">
+          <a href="mailto:aryadavaaa@gmail.com" class="hover:text-gray-900 transition-colors inline-flex items-center gap-1.5">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Kirim Email Langsung</span>
+          </a>
+          <a href="https://drive.google.com/drive/folders/1lLH067x3CSBA_-FM50sA89pNP1af_Iha" target="_blank" rel="noopener noreferrer" class="hover:text-gray-900 transition-colors inline-flex items-center gap-1.5">
+            <i data-lucide="folder" class="w-4 h-4"></i>
+            <span>Google Drive Portofolio</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1-w1WN0QitBcED7GEw-g4OsPKdOkq6SVM/view" target="_blank" rel="noopener noreferrer" class="hover:text-gray-900 transition-colors inline-flex items-center gap-1.5">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+            <span>PDF Portofolio 2026</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 bg-[#F8F9FA] py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-500">
+      <p>&copy; 2026 Aryadava Ruvirifqika. Seluruh hak cipta dilindungi.</p>
+      <p>Graphic Designer &bull; Video Editor &bull; Content Creator</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gray-900/60 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl border border-gray-200 max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 z-10 bg-white/95 backdrop-blur-sm border-b border-gray-200 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="modal-category" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-blue-700"></span>
+          <span id="modal-year" class="text-xs font-medium text-gray-500"></span>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Tutup detail proyek" class="p-2 rounded-xl text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+        <div class="md:col-span-5 bg-[#F8F9FA] border border-gray-200 rounded-2xl overflow-hidden flex items-center justify-center p-2">
+          <img id="modal-image" src="" alt="" class="w-full max-h-[60vh] object-contain rounded-xl" />
+        </div>
+
+        <div class="md:col-span-7 space-y-5">
+          <div>
+            <p id="modal-client" class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1"></p>
+            <h3 id="modal-title" class="font-heading text-xl sm:text-2xl font-extrabold text-gray-900"></h3>
+            <p id="modal-summary" class="text-sm text-gray-600 mt-2 leading-relaxed"></p>
+          </div>
+
+          <div id="modal-result-box" class="hidden p-3.5 rounded-xl bg-blue-50 border border-blue-100 text-sm text-blue-900 font-medium flex items-center gap-2.5">
+            <i data-lucide="trending-up" class="w-4 h-4 text-blue-600 shrink-0"></i>
+            <span id="modal-result"></span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="p-3.5 rounded-xl bg-[#F8F9FA] border border-gray-200">
+              <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Peran</p>
+              <p id="modal-role" class="font-medium text-gray-900"></p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#F8F9FA] border border-gray-200">
+              <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Tools</p>
+              <div id="modal-tools" class="flex flex-wrap gap-1.5 mt-1"></div>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div>
+              <p class="font-heading font-bold text-gray-900 mb-1">Tantangan</p>
+              <p id="modal-challenge" class="text-gray-600 leading-relaxed"></p>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-gray-900 mb-1">Solusi Kreatif</p>
+              <p id="modal-solution" class="text-gray-600 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a id="modal-link" href="https://drive.google.com/drive/folders/1lLH067x3CSBA_-FM50sA89pNP1af_Iha" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gray-900 text-white text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-blue-600 transition-colors">
+              <span>Lihat Karya Asli di Drive</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-gray-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-lg flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-blue-400"></i>
+    <span id="toast-message">Email berhasil disalin!</span>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script>
+    // Data proyek dimuat dari js/projects.js
+
+    const CATEGORY_LABELS = {
+      "desain-grafis": "Desain Grafis",
+      "editing": "Video Editing",
+      "content-creator": "Content Creation"
+    };
+
+    let activeFilter = "semua";
+
+    function updateFilterCounts() {
+      const counts = {
+        semua: PROJECTS.length,
+        "desain-grafis": PROJECTS.filter(p => p.kategori === "desain-grafis").length,
+        "editing": PROJECTS.filter(p => p.kategori === "editing").length,
+        "content-creator": PROJECTS.filter(p => p.kategori === "content-creator").length
+      };
+      document.querySelectorAll("[data-count]").forEach(el => {
+        const key = el.getAttribute("data-count");
+        el.textContent = `(${counts[key] ?? 0})`;
+      });
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById("projects-grid");
+      const filtered = activeFilter === "semua"
+        ? PROJECTS
+        : PROJECTS.filter(p => p.kategori === activeFilter);
+
+      grid.innerHTML = filtered.map(project => {
+        const isVideo = project.kategori === "editing" || project.rasioMedia === "9:16";
+        return `
+          <article
+            data-project-id="${project.id}"
+            tabindex="0"
+            role="button"
+            aria-label="Lihat detail proyek ${project.judul}"
+            class="project-card group cursor-pointer bg-white border border-gray-200 rounded-2xl overflow-hidden flex flex-col focus:outline-none focus:ring-2 focus:ring-blue-600"
+          >
+            <div class="relative aspect-[4/5] bg-gray-100 overflow-hidden">
+              <img
+                src="${project.thumbnail}"
+                alt="${project.judul}"
+                loading="lazy"
+                class="w-full h-full object-cover object-top"
+              />
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/95 text-gray-900 shadow-sm border border-gray-200">
+                  ${CATEGORY_LABELS[project.kategori]}
+                </span>
+              </div>
+              ${isVideo ? `
+                <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-gray-900/85 text-white flex items-center justify-center shadow-sm">
+                  <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                </div>
+              ` : ""}
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+              <div>
+                <p class="text-xs font-medium text-gray-500">${project.klien} &bull; ${project.tahun}</p>
+                <h3 class="font-heading font-bold text-base text-gray-900 mt-1 group-hover:text-blue-600 transition-colors leading-snug">
+                  ${project.judul}
+                </h3>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-gray-100 text-xs font-semibold text-gray-700">
+                <span>Lihat Detail</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-gray-400 group-hover:text-blue-600 transition-colors"></i>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openProjectModal(projectId) {
+      const project = PROJECTS.find(p => p.id === projectId);
+      if (!project) return;
+
+      document.getElementById("modal-category").textContent = CATEGORY_LABELS[project.kategori];
+      document.getElementById("modal-year").textContent = project.tahun;
+      document.getElementById("modal-client").textContent = project.klien;
+      document.getElementById("modal-title").textContent = project.judul;
+      document.getElementById("modal-summary").textContent = project.ringkasan;
+      document.getElementById("modal-role").textContent = project.peran;
+      document.getElementById("modal-challenge").textContent = project.tantangan;
+      document.getElementById("modal-solution").textContent = project.solusi;
+
+      const img = document.getElementById("modal-image");
+      img.src = project.thumbnail;
+      img.alt = project.judul;
+
+      const toolsWrap = document.getElementById("modal-tools");
+      toolsWrap.innerHTML = project.tools.map(t =>
+        `<span class="text-xs font-medium bg-white border border-gray-200 text-gray-700 px-2.5 py-0.5 rounded-full">${t}</span>`
+      ).join("");
+
+      const resultBox = document.getElementById("modal-result-box");
+      if (project.hasil) {
+        document.getElementById("modal-result").textContent = project.hasil;
+        resultBox.classList.remove("hidden");
+      } else {
+        resultBox.classList.add("hidden");
+      }
+
+      const linkEl = document.getElementById("modal-link");
+      linkEl.href = project.tautanKarya || "https://drive.google.com/drive/folders/1lLH067x3CSBA_-FM50sA89pNP1af_Iha";
+
+      const modal = document.getElementById("project-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById("project-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = message;
+      toast.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 2800);
+    }
+
+    function copyEmailToClipboard() {
+      const email = "aryadavaaa@gmail.com";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast("Email aryadavaaa@gmail.com berhasil disalin!");
+        }).catch(() => fallbackCopy(email));
+      } else {
+        fallbackCopy(email);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Email aryadavaaa@gmail.com berhasil disalin!");
+      } catch (e) {
+        showToast("Email: aryadavaaa@gmail.com");
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      updateFilterCounts();
+      renderProjects();
+
+      // Event delegation untuk kartu proyek
+      const grid = document.getElementById("projects-grid");
+      grid.addEventListener("click", (e) => {
+        const card = e.target.closest("[data-project-id]");
+        if (card) openProjectModal(card.getAttribute("data-project-id"));
+      });
+      grid.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          const card = e.target.closest("[data-project-id]");
+          if (card) {
+            e.preventDefault();
+            openProjectModal(card.getAttribute("data-project-id"));
+          }
+        }
+      });
+
+      // Filter kategori
+      document.getElementById("filter-tabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        activeFilter = btn.getAttribute("data-filter");
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProjects();
+      });
+
+      // Modal close handlers
+      document.getElementById("modal-close-btn").addEventListener("click", closeProjectModal);
+      document.getElementById("project-modal").addEventListener("click", (e) => {
+        if (e.target.id === "project-modal") closeProjectModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeProjectModal();
+      });
+
+      // Salin email
+      document.getElementById("copy-email-btn").addEventListener("click", copyEmailToClipboard);
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+      });
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
